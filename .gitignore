@@ -1,0 +1,30 @@
+# Byte-compiled / Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Build / Packaging
+build/
+dist/
+*.spec
+
+# Dados e recortes pessoais do usuário
+macros/*.json
+templates/*.png
+!macros/.gitkeep
+!templates/.gitkeep
+
+# Ambientes virtuais
+.venv/
+venv/
+env/
+
+# Testes e IDEs
+.pytest_cache/
+.coverage
+.vscode/
+.idea/
+
+# Temporários do SO
+Thumbs.db
+Desktop.ini
